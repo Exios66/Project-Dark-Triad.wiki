@@ -1,48 +1,148 @@
-# Dark Triad Assessments
+# Dark Triad Assessment Psychometrics Tool
 
-Welcome to the Dark Triad Assessments repository wiki. This resource provides information on various psychological assessments used to measure the Dark Triad personality traits: Machiavellianism, Narcissism, and Psychopathy.
+Welcome to the comprehensive wiki for the Dark Triad Assessment Psychometrics Tool. This resource serves as a central hub for researchers, clinicians, and enthusiasts interested in the Dark Triad personality traits: Machiavellianism, Narcissism, and Psychopathy. Our tool provides a robust platform for assessment, analysis, and exploration of these complex psychological constructs.
 
-# Dark Triad Assessments Web Application
+## Table of Contents
 
-Welcome to the wiki for the Dark Triad Assessments Web Application. This application provides a comprehensive suite of psychological assessments and statistical analysis tools for researchers and practitioners interested in dark personality traits and related constructs.
+1. [Introduction to the Dark Triad](#introduction-to-the-dark-triad)
+2. [Our Psychometric Tool](#our-psychometric-tool)
+3. [Assessments](#assessments)
+4. [Psychometric Calculator](#psychometric-calculator)
+5. [API Documentation](#api-documentation)
+6. [Literature Review](#literature-review)
+7. [Philosophical Foundations](#philosophical-foundations)
+8. [Psychological History](#psychological-history)
+9. [Evolution of Dark Triad Assessments](#evolution-of-dark-triad-assessments)
+10. [Recent Research Developments](#recent-research-developments)
+11. [Additional Resources](#additional-resources)
+12. [Contributing](#contributing)
 
-## Overview
+## Introduction to the Dark Triad
 
-Our application offers:
+The Dark Triad is a group of three personality traits that are characterized by malevolence:
 
-1. **Multiple Assessments**: Including the Short Dark Triad (SDT3), Dirty Dozen, Short Dark Tetrad (SDT4), MACH IV, MMPI-style, HEXACO, and OCEAN (Big Five) assessments.
-2. **Statistical Analysis**: A range of statistical tools, including Cronbach's Alpha, ANOVA, Factor Analysis, and more.
-3. **Data Visualization**: Interactive charts and graphs for assessment results and statistical analyses.
-4. **User-Friendly Features**: Dark mode, auto-advance questions, export/import functionality, and more.
+1. **Machiavellianism**: Named after Niccolò Machiavelli, this trait is characterized by manipulation and exploitation of others, cynicism, and pragmatic morality.
+2. **Narcissism**: Excessive self-love, grandiosity, pride, and a lack of empathy for others.
+3. **Psychopathy**: Characterized by antisocial behavior, impulsivity, selfishness, callousness, and remorselessness.
 
-## Quick Start
+[Learn more about the Dark Triad](link-to-detailed-dark-triad-page)
 
-To use the application:
+## Our Psychometric Tool
 
-1. Open the `index.html` file in a web browser.
-2. Choose an assessment or select "Statistics" for data analysis.
-3. Follow the on-screen instructions to complete assessments or upload data for analysis.
+Our Dark Triad Assessment Psychometrics Tool offers:
 
-## Wiki Contents
+- Multiple validated assessments
+- Advanced statistical analysis
+- Data visualization capabilities
+- User-friendly interface with customizable features
+- Secure data handling and privacy protection
 
-- [Assessments](Assessments): Details on each psychological assessment.
-- [Features](Features): Overview of the application's user interface features.
-- [Statistical Analysis](Statistical-Analysis): Information on available statistical tools.
-- [Data Visualization](Data-Visualization): Guide to interpreting charts and graphs.
-- [Technical Details](Technical-Details): Information for developers and technical users.
-- [Contributing](Contributing): Guidelines for contributing to the project.
-- [License](License): Licensing information for the project.
+[Explore tool features](link-to-tool-features-page)
 
-We hope you find this helpful application for your research or practice. If you have any questions or suggestions, please feel free to contribute or contact the project maintainers.
+## Assessments
 
-## Contributing to this Wiki
+We offer a variety of assessments, including:
 
-We welcome contributions to improve and expand this wiki. If you have suggestions or additional research findings or want to add new assessments, please follow our [contribution guidelines](link-to-contribution-guidelines).
+1. Short Dark Triad (SD3)
+2. Dirty Dozen
+3. Short Dark Tetrad (SD4)
+4. MACH-IV
+5. Narcissistic Personality Inventory (NPI)
+6. Levenson Self-Report Psychopathy Scale (LSRP)
+7. HEXACO Personality Inventory
+8. Five-Factor Model (Big Five) Assessment
 
-## References and Further Reading
+[View all assessments](link-to-assessments-page)
 
-1. Paulhus, D. L., & Williams, K. M. (2002). The Dark Triad of personality: Narcissism, Machiavellianism, and psychopathy. Journal of Research in Personality, 36(6), 556-563.
+## Psychometric Calculator
 
-2. Jones, D. N., & Paulhus, D. L. (2014). Introducing the Short Dark Triad (SD3): A brief measure of dark personality traits. Assessment, 21(1), 28-41.
+Our built-in psychometric calculator allows researchers to:
 
-3. Jonason, P. K., & Webster, G. D. (2010). The Dirty Dozen: A Concise Measure of the Dark Triad. Psychological Assessment, 22(2), 420-432.
+- Calculate reliability coefficients (e.g., Cronbach's alpha)
+- Perform factor analysis
+- Conduct item response theory (IRT) analyses
+- Generate norm-referenced scores
+
+[Access psychometric calculator](link-to-calculator-page)
+
+## API Documentation
+
+For developers and researchers looking to integrate our tool into their own applications, we provide a comprehensive API:
+
+- RESTful API for assessment administration
+- Data retrieval and analysis endpoints
+- Authentication and security protocols
+
+[View API documentation](link-to-api-docs)
+
+## Literature Review
+
+Our extensive literature review covers:
+
+- Seminal papers in Dark Triad research
+- Meta-analyses and systematic reviews
+- Recent empirical studies
+- Theoretical frameworks and debates
+
+[Explore literature review](link-to-literature-review)
+
+## Philosophical Foundations
+
+Delve into the philosophical underpinnings of the Dark Triad:
+
+- Machiavellian philosophy and its modern interpretations
+- Philosophical perspectives on narcissism from ancient Greece to contemporary thought
+- Ethical considerations surrounding psychopathy and moral responsibility
+
+[Read about philosophical foundations](link-to-philosophy-page)
+
+## Psychological History
+
+Trace the development of Dark Triad concepts in psychology:
+
+- Early conceptualizations of manipulative personalities
+- Development of narcissism as a psychological construct
+- Evolution of psychopathy theories in clinical and forensic psychology
+
+[Explore psychological history](link-to-psych-history)
+
+## Evolution of Dark Triad Assessments
+
+Learn about the historical development of Dark Triad assessments:
+
+- Early individual trait measures
+- Introduction of the Dark Triad as a unified concept
+- Development and validation of comprehensive Dark Triad scales
+
+[View assessment history](link-to-assessment-history)
+
+## Recent Research Developments
+
+Stay updated on the latest findings in Dark Triad research:
+
+- Neurobiological correlates of Dark Triad traits
+- Cross-cultural studies and universality of the Dark Triad
+- Implications for organizational behavior and leadership
+- Dark Triad in the digital age: online behavior and social media
+
+[Read recent developments](link-to-recent-research)
+
+## Additional Resources
+
+- Glossary of terms
+- FAQs
+- Video tutorials on using the psychometric tool
+- Downloadable data sets for practice and replication
+- Links to relevant conferences and workshops
+
+[Access additional resources](link-to-resources)
+
+## Contributing
+
+We welcome contributions from researchers, clinicians, and enthusiasts. Learn how you can contribute to expanding our knowledge base and improving our psychometric tool.
+
+[Contribution guidelines](link-to-contribution-guidelines)
+
+---
+
+We hope this comprehensive wiki serves as a valuable resource in your exploration of the Dark Triad. For any questions, suggestions, or support, please [contact us](link-to-contact-page).

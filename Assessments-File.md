@@ -5,6 +5,6 @@
 ## NPI
 
 ## MACH-IV
-[Learn more about the Mach-IV & V SCALES](link-to-MACH-IV)
+[Learn more about the Mach-IV & V SCALES](MACH-IV)
 
 ## DIRTY DOZEN

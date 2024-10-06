@@ -114,7 +114,7 @@ Learn about the historical development of Dark Triad assessments:
 - Introduction of the Dark Triad as a unified concept
 - Development and validation of comprehensive Dark Triad scales
 
-[View assessment history](link-to-assessment-history)
+[View assessment history](Assessment-History-Dark Triad)
 
 ## Recent Research Developments
 

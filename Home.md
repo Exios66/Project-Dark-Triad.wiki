@@ -12,7 +12,7 @@ Welcome to the comprehensive wiki for the Dark Triad Assessment Psychometrics To
 6. [Literature Review](#literature-review)
 7. [Philosophical Foundations](#philosophical-foundations)
 8. [Psychological History](#psychological-history)
-9. [Evolution of Dark Triad Assessments](#Assessments-History)
+9. [Evolution of Dark Triad Assessments](#Assessment-History-to-the-Dark-Triad)
 10. [Recent Research Developments](#recent-research-developments)
 11. [Additional Resources](#additional-resources)
 12. [Contributing](#contributing)

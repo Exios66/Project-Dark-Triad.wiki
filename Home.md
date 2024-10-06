@@ -104,7 +104,7 @@ Trace the development of Dark Triad concepts in psychology:
 - Development of narcissism as a psychological construct
 - Evolution of psychopathy theories in clinical and forensic psychology
 
-[Explore psychological history](link-to-psych-history)
+[Explore psychological history] (link-to-psych-history)
 
 ## Evolution of Dark Triad Assessments
 
